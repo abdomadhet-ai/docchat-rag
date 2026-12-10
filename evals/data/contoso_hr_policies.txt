@@ -1,0 +1,11 @@
+Contoso Retail Group - Human Resources Policies
+
+Annual leave. Employees of Contoso Retail receive 21 days of paid annual leave. Up to 8 unused days may be carried into the following year and must be used before June 30.
+
+Sick leave. Contoso grants 10 paid sick days per year; a doctor's note is required after 3 consecutive days of absence.
+
+Remote work. Store-support staff may work from home 2 days per week once they have completed 6 months of service. Store employees are not eligible for remote work.
+
+Travel. The Contoso meal allowance is 55 USD per day for domestic trips and 90 USD per day for international trips. Expense claims must be submitted within 30 days.
+
+Leaving the company. Departing Contoso employees return their equipment on their last working day. A fee of 200 USD is charged for each missing access card.

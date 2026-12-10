@@ -1,0 +1,135 @@
+[
+  {
+    "id": "q01",
+    "question": "How many days of paid annual leave do full-time Northwind employees get, and how many can be carried over?",
+    "language": "en",
+    "answerable": true,
+    "expected_answer": "24 days of paid annual leave per year; up to 5 unused days can be carried over (they expire on March 31).",
+    "expected_sources": [
+      {
+        "file": "northwind_handbook.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "What is Northwind's daily meal allowance when travelling internationally?",
+    "language": "en",
+    "answerable": true,
+    "expected_answer": "70 USD per day for international business travel.",
+    "expected_sources": [
+      {
+        "file": "northwind_handbook.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "كام يوم في الأسبوع ينفع موظف Northwind يشتغل من البيت؟",
+    "language": "ar",
+    "answerable": true,
+    "expected_answer": "حتى 3 أيام في الأسبوع بعد انتهاء فترة الاختبار (90 يومًا).",
+    "expected_sources": [
+      {
+        "file": "northwind_handbook.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "What fee does Northwind charge if an employee does not return their badge when leaving the company?",
+    "language": "en",
+    "answerable": true,
+    "expected_answer": "A replacement fee of 350 USD (equipment must be returned within 5 working days).",
+    "expected_sources": [
+      {
+        "file": "northwind_handbook.pdf",
+        "page": 4
+      }
+    ],
+    "notes": "Page 4 is a scanned image — this question only works if OCR succeeded."
+  },
+  {
+    "id": "q05",
+    "question": "ما سعر باقة الأعمال في منصة سحاب وما المساحة التي توفرها؟",
+    "language": "ar",
+    "answerable": true,
+    "expected_answer": "120 جنيهًا مصريًا شهريًا لكل مستخدم، بمساحة 2 تيرابايت.",
+    "expected_sources": [
+      {
+        "file": "sahab_product_guide.docx",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "لو مسحت ملف بالغلط على سحاب، هقدر أرجّعه لحد إمتى؟",
+    "language": "ar",
+    "answerable": true,
+    "expected_answer": "الملف المحذوف يبقى في سلة المحذوفات لمدة 30 يومًا قبل حذفه نهائيًا.",
+    "expected_sources": [
+      {
+        "file": "sahab_product_guide.docx",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "وفيه خصم لو دفعت سنوي؟",
+    "language": "ar",
+    "history": [
+      {
+        "role": "user",
+        "content": "باقة الأعمال في سحاب بكام؟"
+      },
+      {
+        "role": "assistant",
+        "content": "باقة الأعمال سعرها 120 جنيهًا مصريًا شهريًا لكل مستخدم، وتوفر مساحة 2 تيرابايت [1]."
+      }
+    ],
+    "answerable": true,
+    "expected_answer": "نعم، خصم 20% على باقة الأعمال عند الدفع السنوي.",
+    "expected_sources": [
+      {
+        "file": "sahab_product_guide.docx",
+        "page": 2
+      }
+    ],
+    "notes": "Follow-up question: needs conversation memory to resolve what the discount applies to."
+  },
+  {
+    "id": "q08",
+    "question": "ليه اتأجل إطلاق النسخة التجريبية في مشروع Falcon، وإيه الميعاد الجديد؟",
+    "language": "ar",
+    "answerable": true,
+    "expected_answer": "اتأجل من 1 أكتوبر إلى 20 أكتوبر لأن تكامل بوابة الدفع محتاج مراجعة أمنية إضافية.",
+    "expected_sources": [
+      {
+        "file": "project_falcon_notes.txt",
+        "page": 1
+      }
+    ],
+    "notes": "Cross-lingual: Arabic (Egyptian) question over an English document."
+  },
+  {
+    "id": "q09",
+    "question": "What is the parental leave policy at Northwind Analytics?",
+    "language": "en",
+    "answerable": false,
+    "expected_answer": "Not in the documents — the bot should say it could not find the answer.",
+    "expected_sources": []
+  },
+  {
+    "id": "q10",
+    "question": "مين هو المدير التنفيذي لشركة أفق الرقمية؟",
+    "language": "ar",
+    "answerable": false,
+    "expected_answer": "غير موجود في الملفات — يجب أن يقول البوت إنه لم يجد الإجابة.",
+    "expected_sources": []
+  }
+]

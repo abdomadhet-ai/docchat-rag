@@ -1,0 +1,20 @@
+Project Falcon — Steering Committee Meeting Notes
+Date: 2026-09-14
+Attendees: Mona Adel (PM), Karim Fathy (Engineering), Sara Lotfy (Design), Omar Nabil (QA)
+
+Summary
+The team reviewed progress on the mobile banking app redesign. The beta release was moved from October 1 to October 20 because the payment gateway integration needs an additional security audit.
+
+Decisions
+1. The security audit will be performed by an external firm, with a budget of 8,000 USD.
+2. Dark mode is postponed to version 2.1.
+3. Weekly demos will take place every Wednesday at 2 PM.
+Action Items
+- Karim will finish the payment gateway integration by October 5.
+- Sara will deliver the final onboarding screens by September 25.
+- Omar will prepare a regression test plan covering 120 test cases.
+
+Risks
+The main risk is the dependency on the bank's API sandbox, which has had two outages this month. Mona will escalate the issue to the bank's technical account manager.
+
+Next meeting: 2026-09-28.
